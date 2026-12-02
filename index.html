@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDITAR: cambia el título y la descripción que aparecen en la pestaña del navegador. -->
+  <meta name="description" content="Portafolio personal de desarrollo de videojuegos.">
+  <title>Vicente Orrego | Portafolio</title>
+
+  <!-- Tipografías y hoja de estilos. No es necesario modificar estas líneas. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <!-- ENCABEZADO: reemplaza [Tu nombre] por tu nombre o apodo. -->
+    <header class="topbar">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">[T]<span>.</span></span>
+        <span> VICENTE ORREGO  / DEV</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+      </nav>
+
+      <!-- EDITAR: reemplaza el correo por el tuyo. -->
+      <a class="nav-cta" href="mailto:vicenteorregopina@gmail.com">Hablemos <span>↗</span></a>
+    </header>
+
+    <main>
+      <!-- PRESENTACIÓN: personaliza el texto, tu especialidad y los enlaces de contacto. -->
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <!-- EDITAR: puedes cambiar este mensaje de disponibilidad. -->
+          <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE PARA NUEVOS PROYECTOS</p>
+
+          <!-- EDITAR: escribe una frase corta que describa tu trabajo. -->
+          <h1>Creo niveles.<br><span class="outlined">Fabrico</span> experiencias<span class="accent">.</span></h1>
+          <p class="hero-description">
+            Soy <strong>Vicente Orrego</strong>, desarrollador de videojuegos.
+            Me interesa el diseño de nivel y disfruto creando mapas.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Ver mis proyectos <span>↓</span></a>
+            <!-- EDITAR: utiliza el mismo correo que colocaste en el encabezado. -->
+            <a class="text-link" href="mailto:vicenteorregopina@gmail.com">Contactar <span>↗</span></a>
+          </div>
+
+          <!-- EDITAR: reemplaza estas áreas por tus especialidades. -->
+          <div class="hero-meta">
+            <span>UNITY</span><i></i><span>BLENDER</span><i></i><span>DISEÑO DE NIVELES</span>
+          </div>
+        </div>
+
+        <!-- Ilustración decorativa hecha con CSS. Puedes conservarla sin cambios. -->
+        <div class="hero-art" aria-label="Ilustración abstracta de un mundo digital">
+          <div class="art-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="planet"><div class="planet-shine"></div><div class="planet-ring"></div></div>
+          <div class="floating-card card-code"><span class="card-label">CURRENT BUILD</span><strong>MY_PROJECT</strong><span class="build-status">● PLAYABLE</span></div>
+          <div class="floating-card card-coord">X: 04.28<br>Y: 12.06<br>Z: 08.91</div>
+          <span class="art-cross cross-one">＋</span>
+          <span class="art-cross cross-two">＋</span>
+          <span class="art-caption">A WORLD IN PROGRESS</span>
+        </div>
+        <div class="scroll-note"><span class="scroll-line"></span> SCROLL PARA EXPLORAR</div>
+      </section>
+
+      <!-- PROYECTOS: completa las tres tarjetas. Puedes duplicar una si necesitas más. -->
+      <section class="projects section-wrap" id="proyectos">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / MI TRABAJO</p><h2>Proyectos<span class="accent">.</span></h2></div>
+          <p class="section-intro">Una selección de videojuegos, prototipos y experiencias en las que he trabajado.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- TARJETA 1: cambia la imagen (src), el texto (alt), el título, la descripción y los dos enlaces (href). -->
+          <article class="project-card">
+            <a class="project-image" href="https://itch.io/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto 1">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnXyfQJnpRg73lFxGR_UaEuEpkfWGoxJhyEI172CnM3OIYO_zMXJEMlag&s=10" alt="Captura del proyecto 1">
+            </a>
+            <div class="project-info">
+              <div>
+                <h3>Op. Azure Shield</h3>
+                <p>Un juego de estrategia similar a WARNO y 112 Operator en el cual controlas unidades en un area de desastre natural</p>
+              </div>
+            </div>
+            <a class="project-button" href="https://itch.io/" target="_blank" rel="noopener noreferrer">Ver proyecto <span>↗</span></a>
+          </article>
+
+          <!-- TARJETA 2: reemplaza todos los datos de ejemplo por los de tu segundo proyecto. -->
+          <article class="project-card">
+            <a class="project-image" href="https://itch.io/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto 2">
+              <img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipdJSQFEyclI/v1/-1x-1.webp" alt="Captura del proyecto 2">
+            </a>
+            <div class="project-info">
+              <div>
+                <h3>Split Apart</h3>
+                <p>Un juego de aventuras en el que controlas a un pinguino bebe que es separado de su madre.
+                   Yo me encargue de la programacion y el diseño de niveles</p>
+              </div>
+            </div>
+            <a class="project-button" href="https://itch.io/" target="_blank" rel="noopener noreferrer">Ver proyecto <span>↗</span></a>
+          </article>
+
+          <!-- TARJETA 3: reemplaza todos los datos de ejemplo por los de tu tercer proyecto. -->
+          <article class="project-card">
+            <a class="project-image" href="https://itch.io/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto 3">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2jf5y9o_LIuDb6Mt4Vx8ArdcVmbWEdAU8oL2rFA9Aw&s=10" alt="Captura del proyecto 3">
+            </a>
+            <div class="project-info">
+              <div>
+                <h3>Vinculación con el Medio</h3>
+                <p>Use Blender para el modelado y texturizado de un producto estrella de un emprendedor</p>
+              </div>
+            </div>
+            <a class="project-button" href="https://itch.io/" target="_blank" rel="noopener noreferrer">Ver proyecto <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ: escribe una presentación personal breve. -->
+      <section class="about section-wrap" id="sobre-mi">
+        <div class="about-index"><p class="eyebrow">02 / SOBRE MÍ</p><span class="big-index">02</span></div>
+        <div class="about-content">
+          <h2>La tecnología es el medio.<br><span class="muted">La experiencia es el objetivo.</span></h2>
+          <p>Actualmente estoy estudiando ingeniería en realidad virtual y diseño de videojuegos en la Universidad Bernardo O'Higgins.
+
+          </p>
+          <!-- EDITAR: reemplaza el correo por el tuyo. -->
+          <a class="text-link" href="mailto:vicenteorregopina@gmail.com">Contactarme <span>↗</span></a>
+        </div>
+      </section>
+
+      <!-- HABILIDADES: cambia las herramientas y conocimientos por los que realmente dominas. -->
+      <section class="skills section-wrap" id="habilidades">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / HABILIDADES</p><h2>Lo que hago<span class="accent">.</span></h2></div>
+          <p class="section-intro">Herramientas y conocimientos que utilizo en mis proyectos.</p>
+        </div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-num">01</span><h3>Diseño de niveles</h3><p> Unity</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">02</span><h3>Programacion</h3><p> Visual Studio · C# · HTML & CSS</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">03</span><h3>Modelado 3d</h3><p> Blender</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">04</span><h3>Animacion</h3><p> Blender</p><span class="skill-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <!-- CONTACTO: cambia el correo visible y el enlace mailto por tu dirección real. -->
+      <section class="contact" id="contacto">
+        <div class="contact-inner">
+          <p class="eyebrow">04 / CONTACTO</p>
+          <h2>¿Creamos algo<br>juntos<span class="accent">?</span></h2>
+          <a class="contact-button" href="mailto:vicenteorregopina@gmail.com">vicenteorregopina@gmail.com <span>↗</span></a>
+        </div>
+        <div class="contact-decoration">LET'S<br>BUILD<br><span>WORLDS.</span></div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA: personaliza tu frase, año y enlaces a redes o plataformas. -->
+    <footer class="footer">
+      <a class="brand" href="#inicio"><span class="brand-mark">[T]<span>.</span></span><span>VICENTE ORREGO / DEV</span></a>
+      <p>Soggy Cat My Beloved</p>
+      <div class="social-links">
+        <a href="https://github.com/Cosmii4898" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://soggy.cat/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+        <a href="https://soggy.cat/" target="_blank" rel="noopener noreferrer">ITCH.IO ↗</a>
+      </div>
+      <span class="copyright">© 2026 Vicente Orrego Piña</span>
+    </footer>
+
+  </div>
+</body>
+</html>
